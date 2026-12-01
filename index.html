@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam Sanju — Software Developer</title>
+  <meta
+    name="description"
+    content="Shivam Sanju — Software developer in Bangalore working on Go, Kubernetes, and data protection at NetApp. Bikes, black coffee, wildlife safaris, and quiet code."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#whoami">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#whoami" class="brand" aria-label="Shivam Sanju home">
+        <span class="brand-prompt">~/</span><span class="brand-name">shivamsanju</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#work" class="nav-link">work</a>
+        <a href="#life" class="nav-link">life</a>
+        <a href="#favorites" class="nav-link">taste</a>
+        <button
+          type="button"
+          id="palette-trigger"
+          class="cmd-btn"
+          aria-label="Open command palette"
+          title="Command palette (⌘K / Ctrl+K)"
+        >
+          <kbd id="cmd-shortcut-label">⌘K</kbd>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 00 / WHOAMI -->
+    <section id="whoami" class="section hero is-active-section" data-section-title="whoami">
+      <div class="status-line">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>bangalore, india · data protection @ netapp</span>
+      </div>
+
+      <h1 class="hero-title">Shivam Sanju</h1>
+
+      <p class="hero-lead">
+        Software developer building backup, snapshot, and disaster recovery systems in
+        <strong>Go</strong> and <strong>Kubernetes</strong> at NetApp. Outside of distributed
+        storage, I run on black coffee, go on bike rides, train a little, and plan my next
+        wildlife safari.
+      </p>
+
+      <div class="link-row">
+        <a
+          href="https://github.com/shivamsanju"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-link"
+        >
+          <span class="link-prefix">gh/</span>shivamsanju
+        </a>
+        <span class="link-sep" aria-hidden="true">·</span>
+        <a href="mailto:shvmsanju@gmail.com" class="inline-link">
+          shvmsanju@gmail.com
+        </a>
+        <button
+          type="button"
+          id="copy-email-btn"
+          class="copy-chip"
+          aria-label="Copy email address"
+          data-email="shvmsanju@gmail.com"
+        >
+          copy
+        </button>
+      </div>
+    </section>
+
+    <!-- 01 / WORK & STACK -->
+    <section id="work" class="section" data-section-title="work & stack">
+      <div class="section-head">
+        <span class="section-index">01</span>
+        <h2 class="section-title">work &amp; stack</h2>
+      </div>
+
+      <div class="work-block">
+        <div class="work-header">
+          <div>
+            <h3 class="work-role">Software Developer — NetApp</h3>
+            <p class="work-meta">Data Protection · Bangalore</p>
+          </div>
+          <span class="work-tag">present</span>
+        </div>
+
+        <ul class="spec-list">
+          <li class="spec-item">
+            <span class="spec-key">workloads</span>
+            <span class="spec-val">
+              Snapshots, backups, and disaster recovery orchestration for VMware and Kubernetes
+              environments.
+            </span>
+          </li>
+          <li class="spec-item">
+            <span class="spec-key">pnfs</span>
+            <span class="spec-val">
+              Snapshot and restore workflows for parallel NFS (pNFS) servers.
+            </span>
+          </li>
+          <li class="spec-item">
+            <span class="spec-key">daily tools</span>
+            <span class="spec-val tags-inline">
+              <span class="tag">Go</span>
+              <span class="tag">Kubernetes</span>
+              <span class="tag">VMware</span>
+              <span class="tag">pNFS</span>
+              <span class="tag">Backup &amp; DR</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="work-block work-block-muted">
+        <div class="work-header">
+          <div>
+            <h3 class="work-role">Hobby Automation</h3>
+            <p class="work-meta">Personal utilities · Off-hours</p>
+          </div>
+          <span class="work-tag">~/bin</span>
+        </div>
+        <p class="work-desc">
+          Building small, pragmatic apps and scripts to automate repetitive daily tasks—mostly
+          because writing a quick tool is more fun than doing things manually twice.
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 / OFF THE CLOCK -->
+    <section id="life" class="section" data-section-title="off the clock">
+      <div class="section-head">
+        <span class="section-index">02</span>
+        <h2 class="section-title">off the clock</h2>
+      </div>
+
+      <dl class="kv-grid">
+        <div class="kv-row">
+          <dt class="kv-key">coffee</dt>
+          <dd class="kv-val">Black coffee, always. Simple, strong, no distractions.</dd>
+        </div>
+        <div class="kv-row">
+          <dt class="kv-key">bikes</dt>
+          <dd class="kv-val">Long bike rides whenever the road and weather invite one.</dd>
+        </div>
+        <div class="kv-row">
+          <dt class="kv-key">safaris</dt>
+          <dd class="kv-val">Wildlife safaris—slow mornings, quiet trails, tracking in the wild.</dd>
+        </div>
+        <div class="kv-row">
+          <dt class="kv-key">fitness</dt>
+          <dd class="kv-val">Keeping active with regular training to balance desk hours.</dd>
+        </div>
+        <div class="kv-row">
+          <dt class="kv-key">tinkering</dt>
+          <dd class="kv-val">Writing random small apps to automate everyday routines.</dd>
+        </div>
+      </dl>
+
+      <div class="sub-block">
+        <h3 class="sub-heading">places on the bucket list</h3>
+        <div class="places-grid">
+          <div class="place-card">
+            <span class="place-name">Masai Mara</span>
+            <span class="place-region">Kenya · Safari</span>
+          </div>
+          <div class="place-card">
+            <span class="place-name">Serengeti</span>
+            <span class="place-region">Tanzania · Safari</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / SIGNAL & TASTE -->
+    <section id="favorites" class="section" data-section-title="quote, songs & movies">
+      <div class="section-head">
+        <span class="section-index">03</span>
+        <h2 class="section-title">notes, sound &amp; screen</h2>
+      </div>
+
+      <blockquote class="quote-block">
+        <p>
+          “There will be times when you walk into a room and no one there is quite like you.”
+        </p>
+      </blockquote>
+
+      <div class="taste-columns">
+        <div class="taste-col">
+          <h3 class="sub-heading">on repeat</h3>
+          <ul class="track-list">
+            <li class="track-item">
+              <span class="track-num">01</span>
+              <span class="track-info">
+                <span class="track-name">Dooriyaan</span>
+                <span class="track-meta">Love Aaj Kal</span>
+              </span>
+            </li>
+            <li class="track-item">
+              <span class="track-num">02</span>
+              <span class="track-info">
+                <span class="track-name">Kuch Khaas</span>
+                <span class="track-meta">Fashion</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="taste-col">
+          <h3 class="sub-heading">all-time favorites</h3>
+          <ul class="film-list">
+            <li class="film-item">
+              <span class="film-bullet" aria-hidden="true">→</span>
+              <span>James Bond</span>
+            </li>
+            <li class="film-item">
+              <span class="film-bullet" aria-hidden="true">→</span>
+              <span>Harry Potter</span>
+            </li>
+            <li class="film-item">
+              <span class="film-bullet" aria-hidden="true">→</span>
+              <span>Breaking Bad</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-left">shivam sanju · bangalore</span>
+      <div class="footer-hints">
+        <span><kbd>j</kbd>/<kbd>k</kbd> sections</span>
+        <span aria-hidden="true">·</span>
+        <button type="button" id="shortcuts-trigger" class="text-btn">
+          <kbd>?</kbd> shortcuts
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command Palette Modal -->
+  <div id="palette-backdrop" class="modal-backdrop" hidden>
+    <div
+      class="modal palette"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="palette-input-label"
+    >
+      <div class="palette-search-row">
+        <span class="palette-prompt" aria-hidden="true">&gt;</span>
+        <label id="palette-input-label" for="palette-input" class="sr-only">
+          Search commands and sections
+        </label>
+        <input
+          id="palette-input"
+          type="text"
+          class="palette-input"
+          placeholder="Jump to section or run an action..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <kbd class="esc-kbd">esc</kbd>
+      </div>
+      <ul id="palette-list" class="palette-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Cheatsheet Modal -->
+  <div id="shortcuts-backdrop" class="modal-backdrop" hidden>
+    <div
+      class="modal shortcuts-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="shortcuts-title"
+    >
+      <div class="modal-header">
+        <h2 id="shortcuts-title" class="modal-title">keyboard navigation</h2>
+        <button type="button" id="shortcuts-close" class="esc-btn" aria-label="Close">
+          <kbd>esc</kbd>
+        </button>
+      </div>
+      <div class="shortcuts-grid">
+        <div class="shortcut-row">
+          <span class="shortcut-keys"><kbd>j</kbd> / <kbd>k</kbd></span>
+          <span class="shortcut-desc">Next / previous section</span>
+        </div>
+        <div class="shortcut-row">
+          <span class="shortcut-keys"><kbd>g</kbd> <kbd>g</kbd> / <kbd>G</kbd></span>
+          <span class="shortcut-desc">Jump to top / bottom</span>
+        </div>
+        <div class="shortcut-row">
+          <span class="shortcut-keys"><kbd>1</kbd> – <kbd>4</kbd></span>
+          <span class="shortcut-desc">Jump directly to section</span>
+        </div>
+        <div class="shortcut-row">
+          <span class="shortcut-keys"><kbd>⌘K</kbd> / <kbd>/</kbd></span>
+          <span class="shortcut-desc">Open command palette</span>
+        </div>
+        <div class="shortcut-row">
+          <span class="shortcut-keys"><kbd>c</kbd></span>
+          <span class="shortcut-desc">Copy email address</span>
+        </div>
+        <div class="shortcut-row">
+          <span class="shortcut-keys"><kbd>?</kbd></span>
+          <span class="shortcut-desc">Toggle this help</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
